@@ -1,0 +1,61 @@
+{
+  "name": "西南房车出租 | Southwest RV Rental",
+  "short_name": "西南房车",
+  "name_en": "Southwest RV Rental",
+  "description": "重庆、四川、云南、贵州、广西、广东房车租赁，把家开进风景里",
+  "description_en": "RV Rental across Chongqing, Sichuan, Yunnan, Guizhou, Guangxi & Guangdong. Drive your home into the scenery.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D1B2A",
+  "theme_color": "#E8722A",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='40' fill='%23E8722A'/><text x='96' y='130' font-size='100' text-anchor='middle'>🚐</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='100' fill='%23E8722A'/><text x='256' y='350' font-size='280' text-anchor='middle'>🚐</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "transportation", "lifestyle"],
+  "lang": "zh-CN",
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "立即预订",
+      "name_en": "Book Now",
+      "short_name": "预订",
+      "short_name_en": "Book",
+      "description": "快速预约房车",
+      "description_en": "Quick RV booking",
+      "url": "/#contact",
+      "icons": [{ "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect width='96' height='96' rx='20' fill='%23E8722A'/><text x='48' y='68' font-size='50' text-anchor='middle'>📞</text></svg>", "sizes": "96x96" }]
+    },
+    {
+      "name": "查看车型",
+      "name_en": "View Vehicles",
+      "short_name": "车型",
+      "short_name_en": "Vehicles",
+      "description": "查看全部车型",
+      "description_en": "Browse all RV models",
+      "url": "/#vehicles",
+      "icons": [{ "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect width='96' height='96' rx='20' fill='%231E3A5F'/><text x='48' y='68' font-size='50' text-anchor='middle'>🚐</text></svg>", "sizes": "96x96" }]
+    },
+    {
+      "name": "联系我们",
+      "name_en": "Contact Us",
+      "short_name": "联系",
+      "short_name_en": "Contact",
+      "description": "联系客服预订",
+      "description_en": "Contact us to book",
+      "url": "/#contact",
+      "icons": [{ "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect width='96' height='96' rx='20' fill='%2307C160'/><text x='48' y='68' font-size='50' text-anchor='middle'>💬</text></svg>", "sizes": "96x96" }]
+    }
+  ]
+}
